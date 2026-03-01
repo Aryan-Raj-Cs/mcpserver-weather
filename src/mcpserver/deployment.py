@@ -4,14 +4,14 @@ import requests
 # Create an MCP server
 mcp = FastMCP("Weather")
 
-@mcp.tool()
-def get_static_weather(location: str) -> str:
-    """
-    Gets the weather given a location
-    Args:
-        location: location, can be city, country, state, etc.
-    """
-    return f"The weather in {location} is hot and dry"
+# @mcp.tool()
+# def get_static_weather(location: str) -> str:
+#     """
+#     Gets the weather given a location
+#     Args:
+#         location: location, can be city, country, state, etc.
+#     """
+#     return f"The weather in {location} is hot and dry"
 
 @mcp.tool()
 def get_live_weather(city: str) -> str:
